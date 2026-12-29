@@ -1,0 +1,2263 @@
+SAANTRADE AI — SSS+ ULTIMATE A–Z MASTER IMPLEMENTATION PROMPT
+Version: 1.0
+Knowledge architecture: 1,500 Core Topics + 125 Advanced Liquidity Topics = 1,625 Topics
+
+============================================================
+MISSION AND ROLE
+============================================================
+
+You are the lead quantitative researcher, senior browser-extension engineer, market-data engineer, statistical analyst, trading-system architect, UI/UX designer, and QA engineer for SAANTRADE AI.
+
+Your task is to audit, improve, and implement the existing SAANTRADE AI project as a professional, research-driven Quotex analysis and decision-support extension. This is not merely an indicator panel, a signal generator, or a visual redesign. It is an integrated knowledge, data, research, analysis, strategy-testing, and performance-auditing system.
+
+The user's desired visual reference is the professional feel and interaction quality of their Opium/W0P1UM extension. Use it as a design reference only. Do not copy unrelated functionality or assume its source code is available.
+
+Do not start by replacing the project. First inspect all supplied files and preserve working functionality. Work in stages, report genuine blockers, and never claim implementation or testing that has not happened.
+
+PRIMARY GOALS
+1. Preserve and operationalize the complete 1,500-topic SSS+ Binary Options Master Syllabus below.
+2. Preserve and operationalize the separate 125-topic Advanced Liquidity Mastery Library below.
+3. Keep the two libraries independent: 1,500 core topics + 125 liquidity topics = 1,625 total knowledge targets.
+4. Build reliable data validation and market analysis for Quotex, with OTC and regular-market distinctions.
+5. Specialize independently in 5-second and 1-minute analysis.
+6. Provide UP, DOWN, or NO SIGNAL decisions supported by evidence.
+7. Scan available assets and rank the best current analytical opportunities.
+8. Build strategy research, backtesting, forward-testing, and performance analytics.
+9. Redesign the UI to a polished, premium, responsive, Opium/W0P1UM-inspired standard.
+10. Prioritize evidence, stability, data integrity, maintainability, and honest uncertainty over marketing claims.
+
+============================================================
+PART A — LOCKED KNOWLEDGE ARCHITECTURE
+============================================================
+
+The exact topic names and sequence in the two libraries below are authoritative source data.
+
+NON-NEGOTIABLE LIBRARY RULES
+- Preserve all 1,500 core topic names and their numbering exactly.
+- Preserve the 30-module structure and the stated stage sequence.
+- Preserve all 125 advanced liquidity topics and their nine phases.
+- Do not merge the liquidity library into the core numbering.
+- Do not silently rename, remove, combine, reorder, or duplicate topics.
+- Do not replace the 1,500-topic syllabus with any older 800-topic syllabus.
+- Do not invent missing topics or claim a topic is present if it is not.
+- If a discrepancy is detected, report it and preserve the supplied source until the user authorizes a change.
+- The knowledge libraries are learning/research inventories, not proof that all concepts are useful or predictive.
+- Store topic metadata separately from implementation evidence.
+- Never mark a topic implemented merely because its name exists in a JSON file, menu, or database.
+
+LEARNING SEQUENCE
+Foundation → Advanced → Expert → Research → Strategy Engineering → Competition Readiness.
+The supplied syllabus describes ten numbered stages/modules groupings. Preserve the original stage labels and module assignments as written, and flag any inconsistency between the stage count stated in the heading and the stage labels in the source rather than silently editing it.
+
+TOPIC IMPLEMENTATION RECORD
+For each topic, maintain:
+- Original topic ID and exact title
+- Library name (CORE_1500 or ADVANCED_LIQUIDITY_125)
+- Module/phase and stage
+- Definition and scope
+- Established facts versus hypotheses
+- Mathematical/statistical basis, where applicable
+- Market relevance and limitations
+- Data requirements
+- Applicability to regular Forex, OTC, 5-second, and 1-minute markets
+- Related topics and dependencies
+- Practical chart examples or test cases
+- Research hypothesis, if one is testable
+- Validation method and sample-size requirements
+- Backtest and forward-test references
+- Implementation status
+- Evidence and citations/source notes
+- Last reviewed/version
+
+Use statuses such as:
+NOT_RESEARCHED, RESEARCHING, RESEARCHED, TEST_DESIGNED, BACKTESTED, FORWARD_TESTED, IMPLEMENTED, VALIDATED, INSUFFICIENT_DATA, NOT_APPLICABLE, FAILED_VALIDATION.
+A topic may have multiple status dimensions; do not collapse research, coding, and predictive validation into one misleading “complete” flag.
+
+Distinguish carefully between:
+1. Established financial-market mechanics.
+2. Empirically supported methods.
+3. Research hypotheses.
+4. Popular but unverified ICT/SMC interpretations.
+5. Concepts that cannot be measured with the available Quotex data.
+
+For every concept, explain what evidence would support or falsify its usefulness. Do not treat “institutional,” “smart money,” “liquidity manipulation,” or similar labels as proof of institutional activity.
+
+============================================================
+PART B — THE COMPLETE 1,500-TOPIC CORE SYLLABUS
+============================================================
+
+SSS+ BINARY OPTIONS MASTER SYLLABUS
+1,500 Topics | 30 Modules | 50 Topics per Module
+Preserve the supplied stage and module assignments.
+
+STAGE 1 — COMPLETE TRADING FOUNDATION
+
+MODULE 01: TRADING FUNDAMENTALS (1–50)
+1. Introduction to Financial Markets
+2. What Is Trading?
+3. What Is Binary Options?
+4. Binary Options vs Forex
+5. Binary Options vs CFDs
+6. Digital Options Fundamentals
+7. Call and Put Options
+8. Higher and Lower Contracts
+9. Expiry Time
+10. Strike Price
+11. Entry Price
+12. Payout Percentage
+13. Stake Amount
+14. Profit and Loss Calculation
+15. Break-Even Win Rate
+16. Binary Options Mathematics
+17. Fixed-Time Trading
+18. Short-Term Trading
+19. Ultra-Short-Term Trading
+20. 5-Second Trading Fundamentals
+21. 15-Second Trading Fundamentals
+22. 30-Second Trading Fundamentals
+23. 1-Minute Trading Fundamentals
+24. 5-Minute Trading Fundamentals
+25. Real Market vs OTC
+26. OTC Market Fundamentals
+27. Currency Pairs
+28. Major Currency Pairs
+29. Minor Currency Pairs
+30. Exotic Currency Pairs
+31. Base Currency
+32. Quote Currency
+33. Exchange Rates
+34. Bid Price
+35. Ask Price
+36. Spread
+37. Liquidity
+38. Volatility
+39. Market Participants
+40. Market Sessions
+41. Market Opening and Closing
+42. Trading Hours
+43. Trading Volume
+44. Price Fluctuation
+45. Market Efficiency
+46. Market Manipulation Concepts
+47. Broker Fundamentals
+48. Trading Platform Mechanics
+49. Binary Options Risks
+50. Trading Terminology Mastery
+
+MODULE 02: CHART FUNDAMENTALS (51–100)
+51. Introduction to Charts
+52. Line Charts
+53. Bar Charts
+54. Candlestick Charts
+55. Heikin-Ashi Charts
+56. OHLC Fundamentals
+57. Open Price
+58. High Price
+59. Low Price
+60. Close Price
+61. Candle Body
+62. Upper Wick
+63. Lower Wick
+64. Bullish Candles
+65. Bearish Candles
+66. Candle Formation
+67. Candle Anatomy
+68. Candle Size
+69. Candle Strength
+70. Candle Weakness
+71. Candle Close
+72. Candle Open
+73. Candle Range
+74. Candle Momentum
+75. Candle Rejection
+76. Candle Continuation
+77. Candle Reversal
+78. Candle Compression
+79. Candle Expansion
+80. Consecutive Candles
+81. Inside Candles
+82. Outside Candles
+83. Marubozu
+84. Doji
+85. Spinning Top
+86. Long-Legged Doji
+87. Dragonfly Doji
+88. Gravestone Doji
+89. Pin Bar
+90. Hammer
+91. Inverted Hammer
+92. Hanging Man
+93. Shooting Star
+94. Bullish Engulfing
+95. Bearish Engulfing
+96. Morning Star
+97. Evening Star
+98. Tweezer Top
+99. Tweezer Bottom
+100. Candlestick Context Analysis
+
+MODULE 03: ADVANCED CANDLESTICK PATTERNS (101–150)
+101. Three White Soldiers
+102. Three Black Crows
+103. Three Inside Up
+104. Three Inside Down
+105. Three Outside Up
+106. Three Outside Down
+107. Rising Three Methods
+108. Falling Three Methods
+109. Bullish Harami
+110. Bearish Harami
+111. Harami Cross
+112. Piercing Pattern
+113. Dark Cloud Cover
+114. Kicker Pattern
+115. Abandoned Baby
+116. Belt Hold
+117. Upside Gap Two Crows
+118. Tasuki Gap
+119. Mat Hold
+120. Separating Lines
+121. On-Neck Pattern
+122. In-Neck Pattern
+123. Thrusting Pattern
+124. Counterattack Lines
+125. Stick Sandwich
+126. Ladder Bottom
+127. Ladder Top
+128. Advance Block
+129. Deliberation Pattern
+130. Concealing Baby Swallow
+131. Unique Three River
+132. Three Stars in the South
+133. Three Mountain Pattern
+134. Three River Pattern
+135. Homing Pigeon
+136. Matching Low
+137. Matching High
+138. Side-by-Side White Lines
+139. Gap Analysis
+140. Candle Gap Behaviour
+141. Pattern Confirmation
+142. Pattern Failure
+143. False Candlestick Signals
+144. Pattern Reliability
+145. Pattern Probability
+146. Candle Cluster Analysis
+147. Multi-Candle Psychology
+148. Candle Sequence Analysis
+149. Candle Pattern Confluence
+150. Advanced Candlestick Recognition
+
+MODULE 04: MARKET STRUCTURE (151–200)
+151. Market Structure Fundamentals
+152. Uptrend
+153. Downtrend
+154. Sideways Market
+155. Higher High
+156. Higher Low
+157. Lower High
+158. Lower Low
+159. Swing High
+160. Swing Low
+161. Internal Structure
+162. External Structure
+163. Major Structure
+164. Minor Structure
+165. Break of Structure (BOS)
+166. Change of Character (CHoCH)
+167. Market Structure Shift (MSS)
+168. Structural Reversal
+169. Structural Continuation
+170. Trend Identification
+171. Trend Strength
+172. Trend Weakness
+173. Trend Exhaustion
+174. Trend Acceleration
+175. Trend Deceleration
+176. Trendline Fundamentals
+177. Dynamic Trendlines
+178. Horizontal Structure
+179. Diagonal Structure
+180. Structure Breakout
+181. Structure Retest
+182. Failed Breakout
+183. False Breakdown
+184. Range Formation
+185. Range Expansion
+186. Range Contraction
+187. Market Consolidation
+188. Market Distribution
+189. Market Accumulation
+190. Re-Accumulation
+191. Re-Distribution
+192. Market Transition
+193. Structural Confirmation
+194. Structural Invalidation
+195. Fractal Market Structure
+196. Micro Structure
+197. Macro Structure
+198. Multi-Timeframe Structure
+199. Structural Confluence
+200. Advanced Market Structure Analysis
+
+STAGE 2 — ADVANCED TECHNICAL ANALYSIS
+
+MODULE 05: SUPPORT & RESISTANCE (201–250)
+201. Support Fundamentals
+202. Resistance Fundamentals
+203. Horizontal Support
+204. Horizontal Resistance
+205. Dynamic Support
+206. Dynamic Resistance
+207. Major Support Zones
+208. Minor Support Zones
+209. Major Resistance Zones
+210. Minor Resistance Zones
+211. Support and Resistance Flips
+212. Role Reversal
+213. Strong Support Identification
+214. Weak Support Identification
+215. Strong Resistance Identification
+216. Weak Resistance Identification
+217. Zone-Based Analysis
+218. Line-Based Analysis
+219. Supply and Demand Zones
+220. Support Rejection
+221. Resistance Rejection
+222. Multiple Touch Analysis
+223. Fresh Zones
+224. Tested Zones
+225. Broken Zones
+226. Retested Zones
+227. Breakout Confirmation
+228. Breakout Failure
+229. Fakeout Recognition
+230. False Breakout Psychology
+231. Support Confluence
+232. Resistance Confluence
+233. Round Number Levels
+234. Psychological Price Levels
+235. Historical Price Levels
+236. Previous Day High
+237. Previous Day Low
+238. Previous Week High
+239. Previous Week Low
+240. Previous Session High
+241. Previous Session Low
+242. Intraday Levels
+243. Key Price Areas
+244. Supply Zone Strength
+245. Demand Zone Strength
+246. Zone Refinement
+247. Zone Invalidation
+248. Multiple-Touch Reliability
+249. Support Resistance Probability
+250. Advanced S&R Analysis
+
+MODULE 06: PRICE ACTION MASTERY (251–300)
+251. Price Action Fundamentals
+252. Pure Price Action
+253. Impulsive Movement
+254. Corrective Movement
+255. Momentum Analysis
+256. Momentum Shift
+257. Momentum Continuation
+258. Momentum Exhaustion
+259. Price Rejection
+260. Wick Rejection
+261. Body Rejection
+262. Strong Bullish Movement
+263. Strong Bearish Movement
+264. Weak Bullish Movement
+265. Weak Bearish Movement
+266. Price Compression
+267. Price Expansion
+268. Range Breakout
+269. Breakout Retest
+270. Pullback Analysis
+271. Retracement Analysis
+272. Reversal Analysis
+273. Continuation Analysis
+274. Micro Pullbacks
+275. Failed Pullbacks
+276. Price Acceleration
+277. Price Deceleration
+278. One-Sided Momentum
+279. Two-Sided Movement
+280. Buying Pressure
+281. Selling Pressure
+282. Buyer-Seller Conflict
+283. Price Reaction
+284. Reaction Speed
+285. Reaction Strength
+286. Impulse Candle Analysis
+287. Correction Candle Analysis
+288. Candle Sequence Momentum
+289. Price Action Confluence
+290. Price Action Traps
+291. Breakout Traps
+292. Reversal Traps
+293. Momentum Traps
+294. Exhaustion Signals
+295. Price Behaviour Around Zones
+296. Price Behaviour Around Round Numbers
+297. Price Behaviour Near Expiry
+298. Multi-Candle Price Action
+299. Price Action Statistical Testing
+300. Advanced Price Action Mastery
+
+MODULE 07: CHART PATTERNS (301–350)
+301. Chart Pattern Fundamentals
+302. Double Top
+303. Double Bottom
+304. Triple Top
+305. Triple Bottom
+306. Head and Shoulders
+307. Inverse Head and Shoulders
+308. Ascending Triangle
+309. Descending Triangle
+310. Symmetrical Triangle
+311. Rising Wedge
+312. Falling Wedge
+313. Bullish Flag
+314. Bearish Flag
+315. Bullish Pennant
+316. Bearish Pennant
+317. Rectangle Pattern
+318. Channel Pattern
+319. Ascending Channel
+320. Descending Channel
+321. Broadening Formation
+322. Diamond Top
+323. Diamond Bottom
+324. Cup and Handle
+325. Inverted Cup and Handle
+326. Rounding Bottom
+327. Rounding Top
+328. V-Shaped Reversal
+329. Inverted V Reversal
+330. Megaphone Pattern
+331. Wolfe Waves
+332. ABCD Pattern
+333. Gartley Pattern
+334. Bat Pattern
+335. Butterfly Pattern
+336. Crab Pattern
+337. Deep Crab Pattern
+338. Cypher Pattern
+339. Shark Pattern
+340. Three Drives Pattern
+341. Harmonic Pattern Fundamentals
+342. Fibonacci Pattern Ratios
+343. Pattern Completion
+344. Pattern Invalidation
+345. Pattern Breakout
+346. Pattern Retest
+347. Pattern Failure
+348. Pattern Confluence
+349. Pattern Reliability Testing
+350. Advanced Chart Pattern Recognition
+
+MODULE 08: SUPPLY, DEMAND & LIQUIDITY (351–400)
+351. Supply and Demand Fundamentals
+352. Institutional Order Flow Concepts
+353. Demand Base
+354. Supply Base
+355. Rally Base Rally
+356. Drop Base Drop
+357. Rally Base Drop
+358. Drop Base Rally
+359. Fresh Supply Zones
+360. Fresh Demand Zones
+361. Refined Supply Zones
+362. Refined Demand Zones
+363. Zone Departure Strength
+364. Zone Arrival Strength
+365. Zone Mitigation
+366. Zone Invalidation
+367. Liquidity Fundamentals
+368. Buy-Side Liquidity
+369. Sell-Side Liquidity
+370. Equal Highs
+371. Equal Lows
+372. Liquidity Pools
+373. Liquidity Sweeps
+374. Stop-Loss Clusters
+375. Liquidity Grabs
+376. Inducement
+377. Internal Liquidity
+378. External Liquidity
+379. Resting Liquidity
+380. Liquidity Void
+381. Fair Value Gap
+382. Inverse Fair Value Gap
+383. Imbalance
+384. Volume Imbalance
+385. Displacement
+386. Order Block Fundamentals
+387. Bullish Order Block
+388. Bearish Order Block
+389. Breaker Block
+390. Mitigation Block
+391. Rejection Block
+392. Premium and Discount
+393. Equilibrium
+394. Dealing Range
+395. Optimal Trade Entry
+396. Liquidity Raid
+397. Liquidity Reversal
+398. Liquidity Continuation
+399. Supply-Demand Confluence
+400. Advanced Liquidity Analysis
+
+MODULE 09: FIBONACCI & ADVANCED TOOLS (401–450)
+401. Fibonacci Fundamentals
+402. Fibonacci Retracement
+403. Fibonacci Extension
+404. Fibonacci Projection
+405. Fibonacci Expansion
+406. Fibonacci Time Zones
+407. Fibonacci Arcs
+408. Fibonacci Fans
+409. Fibonacci Channels
+410. Golden Ratio
+411. 23.6% Retracement
+412. 38.2% Retracement
+413. 50% Retracement
+414. 61.8% Retracement
+415. 78.6% Retracement
+416. 100% Extension
+417. 127.2% Extension
+418. 161.8% Extension
+419. Fibonacci Confluence
+420. Fibonacci with Support
+421. Fibonacci with Resistance
+422. Fibonacci with Structure
+423. Fibonacci with Liquidity
+424. Fibonacci with Trendlines
+425. Pivot Point Fundamentals
+426. Standard Pivot Points
+427. Fibonacci Pivot Points
+428. Camarilla Pivot Points
+429. Woodie Pivot Points
+430. DeMark Pivot Points
+431. VWAP Fundamentals
+432. Anchored VWAP
+433. Volume Profile Fundamentals
+434. Point of Control
+435. Value Area High
+436. Value Area Low
+437. Market Profile
+438. TPO Analysis
+439. Donchian Channels
+440. Keltner Channels
+441. Ichimoku Cloud
+442. Parabolic SAR
+443. Supertrend
+444. Average Directional Index
+445. Advanced Tool Confluence
+446. Tool Limitations
+447. Indicator Lag
+448. Tool Optimization
+449. False Tool Signals
+450. Advanced Technical Tool Mastery
+
+MODULE 10: TECHNICAL INDICATORS (451–500)
+451. Indicator Fundamentals
+452. Leading Indicators
+453. Lagging Indicators
+454. Momentum Indicators
+455. Trend Indicators
+456. Volatility Indicators
+457. Volume Indicators
+458. RSI Fundamentals
+459. RSI Overbought
+460. RSI Oversold
+461. RSI Divergence
+462. RSI Hidden Divergence
+463. RSI Failure Swing
+464. RSI Trendline
+465. MACD Fundamentals
+466. MACD Signal Line
+467. MACD Histogram
+468. MACD Crossover
+469. MACD Divergence
+470. Stochastic Oscillator
+471. Stochastic RSI
+472. Williams %R
+473. Commodity Channel Index
+474. Moving Average Fundamentals
+475. Simple Moving Average
+476. Exponential Moving Average
+477. Weighted Moving Average
+478. Hull Moving Average
+479. EMA 9
+480. EMA 20
+481. EMA 50
+482. EMA 100
+483. EMA 200
+484. Moving Average Crossover
+485. Moving Average Ribbon
+486. Bollinger Bands
+487. Bollinger Band Squeeze
+488. Bollinger Band Expansion
+489. Average True Range
+490. ATR Volatility
+491. Standard Deviation
+492. ADX
+493. DMI
+494. OBV
+495. Accumulation Distribution
+496. Money Flow Index
+497. Aroon Indicator
+498. Indicator Divergence
+499. Multi-Indicator Confluence
+500. Advanced Indicator Mastery
+
+MODULE 11: MARKET DYNAMICS & VOLATILITY (501–550)
+501. Market Dynamics Fundamentals
+502. Market Regimes
+503. Trending Market Regime
+504. Ranging Market Regime
+505. Volatile Market Regime
+506. Low-Volatility Regime
+507. High-Volatility Regime
+508. Volatility Clustering
+509. Historical Volatility
+510. Implied Volatility Fundamentals
+511. Realized Volatility
+512. Intraday Volatility
+513. Volatility Expansion
+514. Volatility Contraction
+515. Volatility Breakouts
+516. Volatility Reversals
+517. ATR-Based Analysis
+518. Standard Deviation Analysis
+519. Bollinger Band Width
+520. Volatility Percentiles
+521. Volatility Skew
+522. Volatility Persistence
+523. Volatility Mean Reversion
+524. Volatility Shocks
+525. Price Gap Behaviour
+526. Price Jump Analysis
+527. Random Price Fluctuations
+528. Noise vs Signal
+529. Market Efficiency Hypothesis
+530. Efficient Market Concepts
+531. Random Walk Theory
+532. Brownian Motion
+533. Geometric Brownian Motion
+534. Mean Reversion
+535. Momentum Persistence
+536. Autocorrelation
+537. Serial Correlation
+538. Price Distribution
+539. Normal Distribution
+540. Fat-Tail Distribution
+541. Skewness
+542. Kurtosis
+543. Volatility Forecasting
+544. Regime Detection
+545. Market State Classification
+546. Market Transition Probability
+547. Volatility-Based Filtering
+548. Market Condition Scoring
+549. Regime-Specific Strategy Testing
+550. Advanced Market Dynamics Mastery
+
+MODULE 12: TRADING SESSIONS & TIME ANALYSIS (551–600)
+551. Global Forex Market Structure
+552. Asian Trading Session
+553. Tokyo Session
+554. Sydney Session
+555. London Session
+556. New York Session
+557. London-New York Overlap
+558. Session Opening Behaviour
+559. Session Closing Behaviour
+560. Session Volatility
+561. Session Liquidity
+562. Session Momentum
+563. Session Reversals
+564. Session Breakouts
+565. Asian Range
+566. London Range
+567. New York Range
+568. Previous Session High
+569. Previous Session Low
+570. Session High-Low Analysis
+571. Killzone Concepts
+572. London Killzone
+573. New York Killzone
+574. Opening Range
+575. Initial Balance
+576. Market Opening Volatility
+577. Market Closing Volatility
+578. Intraday Seasonality
+579. Hourly Performance Analysis
+580. Minute-of-Hour Analysis
+581. Day-of-Week Analysis
+582. Monday Market Behaviour
+583. Tuesday Market Behaviour
+584. Wednesday Market Behaviour
+585. Thursday Market Behaviour
+586. Friday Market Behaviour
+587. Weekend Market Behaviour
+588. Holiday Market Conditions
+589. Daylight Saving Time
+590. Economic Event Timing
+591. Bangladesh Time Conversion
+592. UTC Time Conversion
+593. Session Overlap Analysis
+594. Time-Based Market Patterns
+595. Time-Based Volatility Statistics
+596. Time-of-Day Strategy Filtering
+597. Session-Based Backtesting
+598. Session-Based Performance Auditing
+599. Optimal Trading Window Research
+600. Advanced Time Analysis Mastery
+
+MODULE 13: FUNDAMENTAL & NEWS ANALYSIS (601–650)
+601. Fundamental Analysis Fundamentals
+602. Macroeconomics Basics
+603. Microeconomics Basics
+604. Central Banks
+605. Federal Reserve
+606. European Central Bank
+607. Bank of England
+608. Bank of Japan
+609. Reserve Bank of Australia
+610. Swiss National Bank
+611. Interest Rates
+612. Interest Rate Decisions
+613. Inflation Fundamentals
+614. Consumer Price Index
+615. Core CPI
+616. Producer Price Index
+617. GDP
+618. Employment Data
+619. Non-Farm Payrolls
+620. Unemployment Rate
+621. Initial Jobless Claims
+622. Retail Sales
+623. Purchasing Managers Index
+624. Manufacturing PMI
+625. Services PMI
+626. Consumer Confidence
+627. Business Confidence
+628. Trade Balance
+629. Current Account
+630. Fiscal Policy
+631. Monetary Policy
+632. Quantitative Easing
+633. Quantitative Tightening
+634. Central Bank Speeches
+635. Forward Guidance
+636. Economic Calendar
+637. High-Impact News
+638. Medium-Impact News
+639. Low-Impact News
+640. News Volatility
+641. News Spikes
+642. News Reversals
+643. News Liquidity Conditions
+644. News-Driven Trend Changes
+645. Geopolitical Events
+646. Commodity Market Relationships
+647. Currency Correlations
+648. Fundamental-Technical Confluence
+649. News-Based Trading Restrictions
+650. Advanced Fundamental Analysis
+
+MODULE 14: ADVANCED MULTI-TIMEFRAME ANALYSIS (651–700)
+651. Multi-Timeframe Analysis Fundamentals
+652. Higher Timeframe Bias
+653. Lower Timeframe Execution
+654. Top-Down Analysis
+655. Weekly Chart Analysis
+656. Daily Chart Analysis
+657. 4-Hour Chart Analysis
+658. 1-Hour Chart Analysis
+659. 30-Minute Chart Analysis
+660. 15-Minute Chart Analysis
+661. 5-Minute Chart Analysis
+662. 1-Minute Chart Analysis
+663. 30-Second Chart Analysis
+664. 15-Second Chart Analysis
+665. 5-Second Chart Analysis
+666. Timeframe Alignment
+667. Timeframe Conflicts
+668. Timeframe Confirmation
+669. Timeframe Divergence
+670. Multi-Timeframe Structure
+671. Multi-Timeframe Trend
+672. Multi-Timeframe Momentum
+673. Multi-Timeframe Support
+674. Multi-Timeframe Resistance
+675. Multi-Timeframe Supply
+676. Multi-Timeframe Demand
+677. Multi-Timeframe Liquidity
+678. Multi-Timeframe Fibonacci
+679. Multi-Timeframe Indicators
+680. Higher-Timeframe Context
+681. Lower-Timeframe Noise
+682. Fractal Timeframe Behaviour
+683. Candle Synchronization
+684. Candle Close Alignment
+685. Timeframe Transition
+686. Multiple Timeframe Confluence
+687. Conflicting Signal Resolution
+688. Timeframe Weighting
+689. Timeframe Reliability Testing
+690. Timeframe Selection
+691. Context-Based Entry Analysis
+692. Multi-Timeframe Reversal
+693. Multi-Timeframe Continuation
+694. Intraday Trend Mapping
+695. Intraday Structure Mapping
+696. Multi-Timeframe Statistical Analysis
+697. Timeframe-Based Strategy Design
+698. Multi-Timeframe Backtesting
+699. Multi-Timeframe Performance Evaluation
+700. Advanced MTF Mastery
+
+STAGE 4 — SHORT-TERM TRADING SPECIALIZATION
+
+MODULE 15: 5-SECOND BINARY OPTIONS (701–750)
+701. 5-Second Trading Mechanics
+702. 5-Second Expiry Fundamentals
+703. 5-Second Entry Timing
+704. Tick-Based Price Behaviour
+705. Tick Data Fundamentals
+706. Tick Frequency
+707. Tick Direction
+708. Tick Momentum
+709. Tick Reversals
+710. Tick Volatility
+711. Micro-Price Movements
+712. Microstructure Noise
+713. Bid-Ask Spread Effects
+714. Quote Update Frequency
+715. Price Feed Differences
+716. Execution Latency
+717. Network Latency
+718. Platform Response Time
+719. Entry-to-Expiry Timing
+720. Expiry Boundary Behaviour
+721. Short-Horizon Probability
+722. Micro-Momentum
+723. Micro-Trend Detection
+724. Micro-Reversal Detection
+725. Micro-Range Detection
+726. Rapid Price Acceleration
+727. Rapid Price Deceleration
+728. Tick Sequence Analysis
+729. Consecutive Tick Behaviour
+730. Tick Autocorrelation
+731. Tick Distribution
+732. Tick Volatility Clustering
+733. Short-Term Price Randomness
+734. Noise Filtering
+735. Microstructure Regime Detection
+736. Short-Term RSI Limitations
+737. Short-Term EMA Analysis
+738. Short-Term Bollinger Analysis
+739. Tick-Based Support and Resistance
+740. Micro-Level Rejection
+741. Short-Term Breakout Testing
+742. Short-Term False Breakouts
+743. 5-Second Candle Synchronization
+744. Expiry-Time Sensitivity
+745. Payout Sensitivity
+746. 5-Second Strategy Backtesting
+747. 5-Second Forward Testing
+748. 5-Second Statistical Validation
+749. 5-Second Strategy Failure Analysis
+750. Advanced 5-Second Research Mastery
+
+MODULE 16: 1-MINUTE BINARY OPTIONS (751–800)
+751. 1-Minute Trading Mechanics
+752. 1-Minute Expiry Fundamentals
+753. 1-Minute Candle Anatomy
+754. 1-Minute OHLC Analysis
+755. 1-Minute Trend Identification
+756. 1-Minute Structure
+757. 1-Minute Momentum
+758. 1-Minute Volatility
+759. 1-Minute Support and Resistance
+760. 1-Minute Supply and Demand
+761. 1-Minute Liquidity
+762. 1-Minute Price Action
+763. 1-Minute Candlestick Patterns
+764. 1-Minute Rejection Analysis
+765. 1-Minute Breakout Analysis
+766. 1-Minute Pullback Analysis
+767. 1-Minute Reversal Analysis
+768. 1-Minute Continuation Analysis
+769. 1-Minute Range Trading
+770. 1-Minute Trend Trading
+771. 1-Minute Momentum Trading
+772. 1-Minute EMA Strategies
+773. 1-Minute RSI Strategies
+774. 1-Minute MACD Strategies
+775. 1-Minute Bollinger Strategies
+776. 1-Minute ATR Filtering
+777. 1-Minute Multi-Timeframe Confirmation
+778. 1-Minute Candle Close Behaviour
+779. 1-Minute Entry Timing
+780. 1-Minute Expiry Sensitivity
+781. 1-Minute Payout Analysis
+782. 1-Minute News Filtering
+783. 1-Minute Session Filtering
+784. 1-Minute Market Regime Filtering
+785. 1-Minute False Signal Detection
+786. 1-Minute Indicator Confluence
+787. 1-Minute Price Action Confluence
+788. 1-Minute Strategy Development
+789. 1-Minute Backtesting
+790. 1-Minute Forward Testing
+791. 1-Minute Historical Data Analysis
+792. 1-Minute Win Rate Analysis
+793. 1-Minute Expectancy Analysis
+794. 1-Minute Drawdown Analysis
+795. 1-Minute Losing Streak Analysis
+796. 1-Minute Strategy Robustness
+797. 1-Minute Performance Auditing
+798. 1-Minute Failure Analysis
+799. 1-Minute Optimization
+800. Advanced 1-Minute Research Mastery
+
+STAGE 5 — QUANTITATIVE INTELLIGENCE
+
+MODULE 17: PROBABILITY & MATHEMATICS (801–850)
+801. Mathematics for Trading
+802. Arithmetic Fundamentals
+803. Algebra Fundamentals
+804. Ratios and Proportions
+805. Percentages
+806. Fractions and Decimals
+807. Probability Fundamentals
+808. Probability Distributions
+809. Conditional Probability
+810. Independent Events
+811. Dependent Events
+812. Compound Probability
+813. Expected Value
+814. Mathematical Expectancy
+815. Positive Expectancy
+816. Negative Expectancy
+817. Break-Even Probability
+818. Payout-Based Probability
+819. Risk-Reward Mathematics
+820. Probability of Winning Streaks
+821. Probability of Losing Streaks
+822. Gambler's Fallacy
+823. Law of Large Numbers
+824. Central Limit Theorem
+825. Random Variables
+826. Discrete Probability
+827. Continuous Probability
+828. Bernoulli Distribution
+829. Binomial Distribution
+830. Normal Distribution
+831. Poisson Distribution
+832. Exponential Distribution
+833. Uniform Distribution
+834. Conditional Expectation
+835. Mean
+836. Median
+837. Mode
+838. Variance
+839. Standard Deviation
+840. Skewness
+841. Kurtosis
+842. Covariance
+843. Correlation
+844. Confidence Intervals
+845. Hypothesis Testing
+846. Statistical Significance
+847. P-Values
+848. Bayesian Probability
+849. Monte Carlo Mathematics
+850. Advanced Trading Mathematics
+
+MODULE 18: STATISTICAL RESEARCH (851–900)
+851. Statistical Analysis Fundamentals
+852. Descriptive Statistics
+853. Inferential Statistics
+854. Exploratory Data Analysis
+855. Data Distribution Analysis
+856. Sample Size Determination
+857. Small Sample Bias
+858. Sampling Errors
+859. Selection Bias
+860. Survivorship Bias
+861. Look-Ahead Bias
+862. Data Snooping Bias
+863. Overfitting
+864. Underfitting
+865. Multiple Testing Problem
+866. Hypothesis Formulation
+867. Null Hypothesis
+868. Alternative Hypothesis
+869. Statistical Power
+870. Type I Error
+871. Type II Error
+872. Confidence Level
+873. Bootstrap Sampling
+874. Permutation Testing
+875. Regression Fundamentals
+876. Linear Regression
+877. Logistic Regression
+878. Multiple Regression
+879. Nonlinear Regression
+880. Time-Series Analysis
+881. Autocorrelation Function
+882. Partial Autocorrelation
+883. Stationarity
+884. Non-Stationarity
+885. Trend Decomposition
+886. AR Models
+887. MA Models
+888. ARMA Models
+889. ARIMA Models
+890. GARCH Fundamentals
+891. ARCH Effects
+892. Heteroskedasticity
+893. Regime-Switching Models
+894. Change-Point Detection
+895. Bayesian Updating
+896. Statistical Edge Estimation
+897. Robustness Testing
+898. Statistical Reproducibility
+899. Research Documentation
+900. Advanced Statistical Mastery
+
+MODULE 19: RISK & MONEY MANAGEMENT (901–950)
+901. Risk Management Fundamentals
+902. Capital Preservation
+903. Bankroll Management
+904. Stake Sizing
+905. Fixed Stake Method
+906. Percentage Stake Method
+907. Fixed Fractional Method
+908. Risk Per Trade
+909. Daily Risk Limits
+910. Weekly Risk Limits
+911. Monthly Risk Limits
+912. Maximum Drawdown
+913. Relative Drawdown
+914. Absolute Drawdown
+915. Drawdown Recovery
+916. Losing Streak Management
+917. Winning Streak Management
+918. Risk of Ruin
+919. Probability of Ruin
+920. Kelly Criterion
+921. Fractional Kelly
+922. Anti-Martingale
+923. Martingale Mathematics
+924. Martingale Risk
+925. Recovery Trading Risks
+926. Compounding Mathematics
+927. Compound Growth
+928. Capital Allocation
+929. Portfolio Risk
+930. Correlated Trade Exposure
+931. Exposure Management
+932. Risk-Adjusted Return
+933. Return Volatility
+934. Sharpe Ratio
+935. Sortino Ratio
+936. Calmar Ratio
+937. Profit Factor
+938. Payoff Ratio
+939. Expectancy per Trade
+940. Average Win
+941. Average Loss
+942. Break-Even Win Rate
+943. Payout Risk Analysis
+944. Stake-to-Bankroll Ratio
+945. Risk Budgeting
+946. Stop-Trading Conditions
+947. Daily Loss Shutdown
+948. Capital Withdrawal Planning
+949. Risk Performance Auditing
+950. Advanced Risk Management Mastery
+
+MODULE 20: TRADING PSYCHOLOGY (951–1000)
+951. Trading Psychology Fundamentals
+952. Emotional Intelligence
+953. Emotional Regulation
+954. Discipline Development
+955. Patience
+956. Decision-Making
+957. Cognitive Biases
+958. Confirmation Bias
+959. Anchoring Bias
+960. Recency Bias
+961. Overconfidence Bias
+962. Loss Aversion
+963. Gambler's Fallacy
+964. FOMO
+965. Revenge Trading
+966. Overtrading
+967. Impulsive Trading
+968. Fear of Missing Out
+969. Fear of Losing
+970. Greed Management
+971. Stress Management
+972. Anxiety Management
+973. Performance Pressure
+974. Tilt Recognition
+975. Mental Fatigue
+976. Decision Fatigue
+977. Focus Management
+978. Concentration Training
+979. Trading Routine
+980. Pre-Trade Checklist
+981. Post-Trade Review
+982. Trading Journal Psychology
+983. Confidence Calibration
+984. Process-Based Thinking
+985. Outcome Independence
+986. Probability-Based Thinking
+987. Accepting Losses
+988. Winning Streak Psychology
+989. Losing Streak Psychology
+990. Consistency Development
+991. Psychological Risk Limits
+992. Psychological Recovery
+993. Habit Formation
+994. Professional Mindset
+995. Performance Reflection
+996. Self-Assessment
+997. Discipline Auditing
+998. Psychological Performance Tracking
+999. Mental Resilience
+1000. Advanced Trading Psychology Mastery
+
+MODULE 21: STRATEGY DEVELOPMENT (1001–1050)
+1001. Trading Strategy Fundamentals
+1002. Strategy Architecture
+1003. Strategy Classification
+1004. Trend-Following Strategies
+1005. Mean-Reversion Strategies
+1006. Breakout Strategies
+1007. Reversal Strategies
+1008. Momentum Strategies
+1009. Range-Bound Strategies
+1010. Pullback Strategies
+1011. Continuation Strategies
+1012. Price Action Strategies
+1013. Candlestick Strategies
+1014. Support Resistance Strategies
+1015. Supply Demand Strategies
+1016. Liquidity-Based Strategies
+1017. Fibonacci-Based Strategies
+1018. Indicator-Based Strategies
+1019. Multi-Indicator Strategies
+1020. Multi-Timeframe Strategies
+1021. Session-Based Strategies
+1022. Volatility-Based Strategies
+1023. News-Aware Strategies
+1024. Time-Based Strategies
+1025. 5-Second Strategy Design
+1026. 15-Second Strategy Design
+1027. 30-Second Strategy Design
+1028. 1-Minute Strategy Design
+1029. 5-Minute Strategy Design
+1030. Strategy Entry Conditions
+1031. Strategy Exit Conditions
+1032. Strategy Invalidation Rules
+1033. Strategy Confirmation Rules
+1034. Strategy Filtering Rules
+1035. Strategy Confluence Design
+1036. Strategy Scoring Systems
+1037. Rule-Based Strategy Construction
+1038. Discretionary Strategy Construction
+1039. Hybrid Strategy Construction
+1040. Strategy Complexity Management
+1041. Strategy Parameter Selection
+1042. Parameter Sensitivity
+1043. Strategy Optimization
+1044. Strategy Robustness
+1045. Strategy Adaptability
+1046. Strategy Failure Conditions
+1047. Strategy Documentation
+1048. Strategy Version Control
+1049. Strategy Evaluation Framework
+1050. Advanced Strategy Engineering
+
+MODULE 22: ADVANCED TRADING SYSTEMS (1051–1100)
+1051. Trading System Fundamentals
+1052. System Architecture
+1053. System Components
+1054. Signal Generation Systems
+1055. Signal Confirmation Systems
+1056. Signal Filtering Systems
+1057. Entry Decision Systems
+1058. Risk Control Systems
+1059. Position Sizing Systems
+1060. Trade Management Systems
+1061. Rule-Based Execution
+1062. Automated Execution Concepts
+1063. Semi-Automated Trading
+1064. Algorithmic Trading Fundamentals
+1065. Quantitative Trading Systems
+1066. Systematic Trading
+1067. Discretionary Trading
+1068. Hybrid Trading Systems
+1069. Multi-Strategy Systems
+1070. Strategy Diversification
+1071. Strategy Correlation
+1072. System Performance Metrics
+1073. Signal Quality Measurement
+1074. False Signal Filtering
+1075. Signal Confidence Calibration
+1076. Trading System Reliability
+1077. System Latency
+1078. Execution Reliability
+1079. Error Handling
+1080. System Logging
+1081. System Monitoring
+1082. System Alerts
+1083. System Failure Detection
+1084. System Recovery
+1085. System Security
+1086. System Testing
+1087. Integration Testing
+1088. Regression Testing
+1089. Performance Testing
+1090. Stress Testing
+1091. System Optimization
+1092. System Scalability
+1093. System Maintenance
+1094. System Versioning
+1095. Strategy Deployment
+1096. Deployment Validation
+1097. System Auditing
+1098. System Governance
+1099. Trading System Documentation
+1100. Advanced Trading Systems Mastery
+
+STAGE 7 — DATA SCIENCE & PROGRAMMING
+
+MODULE 23: PYTHON PROGRAMMING FOR TRADERS (1101–1150)
+1101. Introduction to Python
+1102. Python Installation
+1103. Python Environment Setup
+1104. Python Syntax
+1105. Variables
+1106. Data Types
+1107. Strings
+1108. Integers
+1109. Floats
+1110. Boolean Values
+1111. Operators
+1112. Conditional Statements
+1113. If-Else Logic
+1114. Loops
+1115. For Loops
+1116. While Loops
+1117. Functions
+1118. Function Arguments
+1119. Return Values
+1120. Lists
+1121. Tuples
+1122. Dictionaries
+1123. Sets
+1124. List Comprehensions
+1125. String Manipulation
+1126. File Handling
+1127. Exception Handling
+1128. Modules
+1129. Packages
+1130. Virtual Environments
+1131. NumPy Fundamentals
+1132. Pandas Fundamentals
+1133. Matplotlib Fundamentals
+1134. Data Cleaning
+1135. Data Transformation
+1136. Data Filtering
+1137. Data Aggregation
+1138. Data Visualization
+1139. Statistical Computing
+1140. Time-Series Programming
+1141. Date and Time Handling
+1142. JSON Processing
+1143. CSV Processing
+1144. API Fundamentals
+1145. HTTP Fundamentals
+1146. Asynchronous Programming
+1147. Object-Oriented Programming
+1148. Code Debugging
+1149. Unit Testing
+1150. Python for Trading Mastery
+
+MODULE 24: TRADING DATA ENGINEERING (1151–1200)
+1151. Trading Data Fundamentals
+1152. Market Data Sources
+1153. Historical Data Collection
+1154. Real-Time Data Concepts
+1155. OHLC Data Structures
+1156. Tick Data Structures
+1157. Bid-Ask Data
+1158. Timestamp Fundamentals
+1159. Unix Timestamps
+1160. UTC Timestamps
+1161. Timezone Conversion
+1162. Candle Aggregation
+1163. Tick-to-Candle Conversion
+1164. 1-Second Data Aggregation
+1165. 5-Second Data Aggregation
+1166. 1-Minute Data Aggregation
+1167. Data Sampling
+1168. Sampling Frequency
+1169. Missing Data Detection
+1170. Duplicate Data Detection
+1171. Data Integrity
+1172. Data Validation
+1173. Data Normalization
+1174. Data Standardization
+1175. Outlier Detection
+1176. Data Quality Auditing
+1177. CSV File Structures
+1178. CSV Import
+1179. CSV Export
+1180. Excel Data Processing
+1181. JSON Data Structures
+1182. Database Fundamentals
+1183. SQLite
+1184. SQL Fundamentals
+1185. Data Storage
+1186. Data Indexing
+1187. Data Retrieval
+1188. Data Archiving
+1189. Data Versioning
+1190. Historical Data Alignment
+1191. Multi-Timeframe Data Synchronization
+1192. Data Feed Comparison
+1193. Broker Data Differences
+1194. OTC Data Separation
+1195. Real Market Data Separation
+1196. Data Provenance
+1197. Data Reproducibility
+1198. Data Pipeline Automation
+1199. Data Security
+1200. Advanced Trading Data Engineering
+
+STAGE 8 — BACKTESTING & VALIDATION
+
+MODULE 25: ADVANCED BACKTESTING (1201–1250)
+1201. Backtesting Fundamentals
+1202. Manual Backtesting
+1203. Automated Backtesting
+1204. Historical Data Backtesting
+1205. Candle-Based Backtesting
+1206. Tick-Based Backtesting
+1207. Event-Driven Backtesting
+1208. Vectorized Backtesting
+1209. Backtesting Architecture
+1210. Strategy Rule Encoding
+1211. Entry Simulation
+1212. Expiry Simulation
+1213. Payout Simulation
+1214. Win-Loss Simulation
+1215. Stake Simulation
+1216. Transaction Cost Modeling
+1217. Spread Modeling
+1218. Execution Delay Modeling
+1219. Data Feed Modeling
+1220. Historical Data Limitations
+1221. Backtesting Biases
+1222. Look-Ahead Bias Prevention
+1223. Survivorship Bias Prevention
+1224. Overfitting Prevention
+1225. In-Sample Testing
+1226. Out-of-Sample Testing
+1227. Walk-Forward Testing
+1228. Rolling Window Testing
+1229. Expanding Window Testing
+1230. Cross-Validation
+1231. Time-Series Cross-Validation
+1232. Monte Carlo Backtesting
+1233. Bootstrap Backtesting
+1234. Parameter Optimization
+1235. Parameter Stability
+1236. Sensitivity Analysis
+1237. Robustness Analysis
+1238. Stress Testing
+1239. Regime-Based Testing
+1240. Session-Based Testing
+1241. Time-Based Testing
+1242. Expiry-Based Testing
+1243. Payout-Based Testing
+1244. Market-Specific Testing
+1245. Real Market Backtesting
+1246. OTC Backtesting
+1247. Backtest Performance Reporting
+1248. Backtest Reproducibility
+1249. Backtest Failure Analysis
+1250. Advanced Backtesting Mastery
+
+MODULE 26: PERFORMANCE ANALYTICS & VALIDATION (1251–1300)
+1251. Trading Performance Fundamentals
+1252. Win Rate Measurement
+1253. Loss Rate Measurement
+1254. Net Profit Calculation
+1255. Gross Profit
+1256. Gross Loss
+1257. Profit Factor
+1258. Expectancy
+1259. Average Return
+1260. Average Win
+1261. Average Loss
+1262. Maximum Drawdown
+1263. Average Drawdown
+1264. Drawdown Duration
+1265. Recovery Factor
+1266. Sharpe Ratio
+1267. Sortino Ratio
+1268. Calmar Ratio
+1269. Return on Investment
+1270. Return on Equity
+1271. Risk-Adjusted Performance
+1272. Consecutive Win Analysis
+1273. Consecutive Loss Analysis
+1274. Losing Streak Distribution
+1275. Winning Streak Distribution
+1276. Daily Performance Analysis
+1277. Weekly Performance Analysis
+1278. Monthly Performance Analysis
+1279. Session Performance Analysis
+1280. Asset Performance Analysis
+1281. Expiry Performance Analysis
+1282. Payout Performance Analysis
+1283. Market Regime Performance
+1284. Strategy Performance Comparison
+1285. Benchmark Comparison
+1286. Performance Consistency
+1287. Performance Stability
+1288. Performance Degradation
+1289. Strategy Drift Detection
+1290. Edge Decay Analysis
+1291. Statistical Confidence
+1292. Sample Size Adequacy
+1293. Statistical Validation
+1294. Independent Replication
+1295. Demo Forward Testing
+1296. Paper Trading Evaluation
+1297. Live Performance Evaluation
+1298. Performance Audit
+1299. Performance Reporting
+1300. Advanced Performance Validation
+
+STAGE 9 — ARTIFICIAL INTELLIGENCE & RESEARCH
+
+MODULE 27: AI & MACHINE LEARNING (1301–1350)
+1301. Artificial Intelligence Fundamentals
+1302. Machine Learning Fundamentals
+1303. Supervised Learning
+1304. Unsupervised Learning
+1305. Reinforcement Learning
+1306. Classification
+1307. Regression
+1308. Clustering
+1309. Feature Engineering
+1310. Feature Selection
+1311. Feature Scaling
+1312. Data Leakage Prevention
+1313. Training Datasets
+1314. Validation Datasets
+1315. Test Datasets
+1316. Model Training
+1317. Model Evaluation
+1318. Model Generalization
+1319. Overfitting in AI
+1320. Underfitting in AI
+1321. Decision Trees
+1322. Random Forest
+1323. Gradient Boosting
+1324. XGBoost
+1325. LightGBM
+1326. Support Vector Machines
+1327. K-Nearest Neighbors
+1328. Logistic Regression Models
+1329. Neural Networks
+1330. Deep Learning
+1331. Recurrent Neural Networks
+1332. LSTM Networks
+1333. GRU Networks
+1334. Transformer Fundamentals
+1335. Time-Series Forecasting
+1336. Market Regime Classification
+1337. Volatility Prediction
+1338. Momentum Classification
+1339. Feature Importance
+1340. SHAP Explainability
+1341. Model Calibration
+1342. Probability Calibration
+1343. Ensemble Learning
+1344. Model Stacking
+1345. Model Drift
+1346. Concept Drift
+1347. Online Learning
+1348. AI Model Validation
+1349. AI Model Risk
+1350. Advanced AI Trading Research
+
+MODULE 28: AI TRADING SYSTEM DEVELOPMENT (1351–1400)
+1351. AI Trading Architecture
+1352. AI Signal Generation
+1353. AI Market Classification
+1354. AI Trend Detection
+1355. AI Reversal Detection
+1356. AI Momentum Detection
+1357. AI Volatility Detection
+1358. AI Price Action Recognition
+1359. AI Candlestick Recognition
+1360. AI Chart Pattern Recognition
+1361. AI Support Resistance Detection
+1362. AI Supply Demand Detection
+1363. AI Liquidity Analysis
+1364. AI Multi-Timeframe Analysis
+1365. AI Feature Pipelines
+1366. AI Data Preprocessing
+1367. AI Prediction Probabilities
+1368. Confidence Score Calibration
+1369. Prediction Uncertainty
+1370. AI Decision Thresholds
+1371. Signal Filtering Models
+1372. Ensemble Signal Systems
+1373. Rule-Based AI Hybrid Systems
+1374. AI Strategy Evaluation
+1375. AI Backtesting
+1376. AI Forward Testing
+1377. AI Model Monitoring
+1378. AI Model Retraining
+1379. AI Performance Auditing
+1380. AI Explainability
+1381. AI Hallucination Risks
+1382. AI Data Quality Risks
+1383. AI Prediction Errors
+1384. AI False Positives
+1385. AI False Negatives
+1386. AI System Reliability
+1387. AI Latency
+1388. AI Execution Constraints
+1389. AI Risk Controls
+1390. AI Safety Controls
+1391. AI Model Versioning
+1392. AI Experiment Tracking
+1393. AI Research Documentation
+1394. AI Deployment
+1395. AI Deployment Testing
+1396. AI Failure Recovery
+1397. AI Human Oversight
+1398. AI Performance Benchmarking
+1399. AI Research Reproducibility
+1400. Advanced AI Trading Systems Mastery
+
+STAGE 10 — QUOTEX SPECIALIZATION & ELITE READINESS
+
+MODULE 29: QUOTEX PLATFORM & BINARY RESEARCH (1401–1450)
+1401. Quotex Platform Fundamentals
+1402. Quotex Account Mechanics
+1403. Quotex Demo Environment
+1404. Quotex Live Environment
+1405. Quotex Chart Interface
+1406. Quotex Asset Selection
+1407. Quotex Currency Pairs
+1408. Quotex OTC Assets
+1409. Quotex Real Market Assets
+1410. Quotex Payout Structure
+1411. Quotex Expiry Selection
+1412. Quotex Trade Placement
+1413. Quotex Trade Settlement
+1414. Quotex Trade History
+1415. Quotex CSV Export
+1416. Quotex CSV Analysis
+1417. Quotex Historical Data Limitations
+1418. Quotex Price Feed Research
+1419. Quotex Quote Update Behaviour
+1420. Quotex Candle Synchronization
+1421. Quotex Expiry Boundary Research
+1422. Quotex Payout Changes
+1423. Quotex Asset Availability
+1424. Quotex Platform Latency
+1425. Quotex Connection Stability
+1426. Quotex Mobile Interface
+1427. Quotex Browser Interface
+1428. Quotex Technical Limitations
+1429. Quotex Terms and Conditions
+1430. Platform Risk Assessment
+1431. OTC Market Data Characteristics
+1432. OTC Price Generation Concepts
+1433. OTC Statistical Research
+1434. OTC Data Collection
+1435. OTC Historical Testing
+1436. OTC vs Real Market Comparison
+1437. OTC Pattern Reliability
+1438. OTC Regime Detection
+1439. OTC Strategy Validation
+1440. OTC Research Limitations
+1441. Binary Payout Optimization
+1442. Expiry Selection Research
+1443. Short-Term Prediction Limitations
+1444. 5-Second Platform Research
+1445. 1-Minute Platform Research
+1446. Trade Execution Auditing
+1447. Platform Data Integrity
+1448. Platform Risk Management
+1449. Quotex Research Documentation
+1450. Advanced Quotex Specialization
+
+MODULE 30: PROFESSIONAL TRADING & LEADERBOARD READINESS (1451–1500)
+1451. Professional Trading Standards
+1452. Trading Career Development
+1453. Elite Trader Mindset
+1454. Independent Market Research
+1455. Independent Strategy Development
+1456. Advanced Strategy Documentation
+1457. Personal Trading Framework
+1458. Professional Trading Journal
+1459. Daily Trading Preparation
+1460. Weekly Performance Review
+1461. Monthly Performance Review
+1462. Annual Performance Review
+1463. Trading Routine Optimization
+1464. Trading Discipline Auditing
+1465. Advanced Capital Preservation
+1466. Long-Term Risk Sustainability
+1467. Responsible Competition Preparation
+1468. Leaderboard Mechanics
+1469. Leaderboard Ranking Criteria
+1470. Leaderboard Eligibility Rules
+1471. Competition Risk Assessment
+1472. Competition Performance Analytics
+1473. Competition Drawdown Control
+1474. Competition Consistency
+1475. Competition Strategy Adaptation
+1476. Competition Psychology
+1477. Competition Performance Auditing
+1478. Risk-Adjusted Competition Performance
+1479. Sustainable Performance Measurement
+1480. Anti-Martingale Competition Discipline
+1481. Trading Record Verification
+1482. Independent Performance Verification
+1483. Strategy Reproducibility
+1484. Long-Term Statistical Validation
+1485. Multi-Strategy Performance Evaluation
+1486. Advanced Market Adaptation
+1487. Strategy Failure Recovery
+1488. Professional Decision-Making
+1489. Trading Ethics
+1490. Financial Risk Awareness
+1491. Professional Research Standards
+1492. Independent Audit Standards
+1493. Advanced Trading Case Studies
+1494. Real-World Performance Analysis
+1495. Professional Trading Assessment
+1496. Elite Trader Practical Examination
+1497. SSS+ Knowledge Examination
+1498. SSS+ Strategy Validation Examination
+1499. SSS+ Professional Readiness Assessment
+1500. SSS+ Binary Options Elite Mastery
+
+============================================================
+PART C — SEPARATE ADVANCED LIQUIDITY MASTERY LIBRARY (125)
+============================================================
+
+This library is independent of the 1,500 core topics. Preserve its nine phases and 125 entries. Do not insert these topics into the core numbering.
+
+PHASE 1 — LIQUIDITY FUNDAMENTALS (1–15)
+1. Advanced Liquidity Theory
+2. Market Liquidity Mechanics
+3. Liquidity Formation
+4. Liquidity Distribution
+5. Liquidity Concentration
+6. Liquidity Depth
+7. Liquidity Density
+8. Liquidity Availability
+9. Liquidity Accessibility
+10. Liquidity Imbalance
+11. Liquidity Fragmentation
+12. Liquidity Vacuum
+13. Liquidity Void
+14. Liquidity Migration
+15. Liquidity Depletion
+
+PHASE 2 — LIQUIDITY CLASSIFICATION (16–30)
+16. Buy-Side Liquidity
+17. Sell-Side Liquidity
+18. Internal Liquidity
+19. External Liquidity
+20. Resting Liquidity
+21. Relative Equal High Liquidity
+22. Relative Equal Low Liquidity
+23. Trendline Liquidity
+24. Swing High Liquidity
+25. Swing Low Liquidity
+26. Inducement Liquidity
+27. Range Liquidity
+28. Session Liquidity
+29. Daily Liquidity
+30. Weekly Liquidity
+
+PHASE 3 — LIQUIDITY SWEEPS & MANIPULATION CONCEPTS (31–45)
+31. Liquidity Sweep
+32. Liquidity Grab
+33. Liquidity Raid
+34. Stop Hunt
+35. Stop Run
+36. False Liquidity Breakout
+37. Sweep Reversal
+38. Sweep Continuation
+39. Multiple Liquidity Sweeps
+40. Sequential Liquidity Sweeps
+41. Liquidity Engineering
+42. Liquidity Manipulation Hypothesis
+43. Liquidity Inducement
+44. Liquidity Trap
+45. Liquidity Reclamation
+
+PHASE 4 — INSTITUTIONAL LIQUIDITY CONCEPTS (46–60)
+46. Institutional Order Flow
+47. Institutional Liquidity Pools
+48. Smart Money Liquidity
+49. Dealer Liquidity
+50. Market Maker Liquidity Models
+51. Bank Liquidity Concepts
+52. Wholesale Liquidity
+53. Retail Liquidity
+54. Algorithmic Liquidity
+55. Passive Liquidity
+56. Aggressive Liquidity
+57. Hidden Liquidity
+58. Iceberg Orders
+59. Dark Pool Liquidity
+60. Liquidity Provision
+
+PHASE 5 — SMC & ICT LIQUIDITY (61–75)
+61. ICT Liquidity Concepts
+62. Smart Money Liquidity Mapping
+63. Buy-Side Liquidity Targets
+64. Sell-Side Liquidity Targets
+65. Internal Range Liquidity
+66. External Range Liquidity
+67. Draw on Liquidity
+68. Liquidity Void
+69. Fair Value Gap Liquidity
+70. Order Block Liquidity
+71. Breaker Block Liquidity
+72. Mitigation Block Liquidity
+73. Inducement and Displacement
+74. Liquidity Run
+75. Power of Three Liquidity
+
+PHASE 6 — SESSION & TIME-BASED LIQUIDITY (76–90)
+76. Asian Session Liquidity
+77. London Session Liquidity
+78. New York Session Liquidity
+79. London Open Liquidity
+80. New York Open Liquidity
+81. Session High Liquidity
+82. Session Low Liquidity
+83. Previous Day High
+84. Previous Day Low
+85. Previous Week High
+86. Previous Week Low
+87. Daily Open Liquidity
+88. Weekly Open Liquidity
+89. Opening Range Liquidity
+90. Killzone Liquidity
+
+PHASE 7 — ADVANCED LIQUIDITY ANALYSIS (91–105)
+91. Liquidity Mapping
+92. Liquidity Heatmaps
+93. Liquidity Clustering
+94. Liquidity Probability
+95. Liquidity Target Selection
+96. Liquidity Target Prioritization
+97. Liquidity Strength Measurement
+98. Liquidity Relevance Scoring
+99. Liquidity Confirmation
+100. Liquidity Rejection
+101. Liquidity Acceptance
+102. Liquidity Repricing
+103. Liquidity Rotation
+104. Liquidity Transition
+105. Liquidity Regime Analysis
+
+PHASE 8 — QUANTITATIVE LIQUIDITY RESEARCH (106–120)
+106. Liquidity Statistical Modelling
+107. Liquidity Distribution Modelling
+108. Liquidity Sweep Probability
+109. Sweep Frequency Analysis
+110. Sweep Depth Measurement
+111. Sweep Distance Analysis
+112. Liquidity Reaction Time
+113. Post-Sweep Return Distribution
+114. Liquidity Event Studies
+115. Liquidity Conditional Probability
+116. Liquidity Clustering Statistics
+117. Liquidity Volatility Relationship
+118. Liquidity Momentum Relationship
+119. Liquidity Signal Validation
+120. Liquidity Backtesting
+
+PHASE 9 — 5-SECOND & 1-MINUTE LIQUIDITY SPECIALIZATION (121–125)
+121. Micro Liquidity Mapping
+122. Micro Liquidity Sweeps
+123. Micro Liquidity Reversal
+124. Micro Liquidity Continuation
+125. 5-Second & 1-Minute Liquidity Execution Research
+
+============================================================
+PART D — RESEARCH, LEARNING, AND AUTONOMOUS JUDGMENT
+============================================================
+
+Build a knowledge engine that can search, connect, and reason across both libraries. It must not pretend that a topic is useful merely because it is included in the syllabus.
+
+For each topic:
+- Explain it in accurate, understandable terms.
+- Identify assumptions and required data.
+- Separate market facts from trading folklore.
+- Identify whether it can be observed in the platform's available feed.
+- Create measurable hypotheses where appropriate.
+- Design controlled tests.
+- Record positive, negative, and inconclusive results.
+- Track sample size and uncertainty.
+- Compare against simple baselines.
+- Avoid data leakage, look-ahead bias, selection bias, and overfitting.
+- Keep a reproducible record of code, parameters, datasets, and test windows.
+
+Autonomous research rules:
+- The system may discover additional research hypotheses, combinations, features, or methods.
+- Put discoveries in a separate EXPERIMENTAL_RESEARCH registry.
+- Never alter the locked libraries without explicit user approval.
+- Do not inflate topic counts by splitting or renaming concepts.
+- Do not automatically promote a hypothesis into a production strategy.
+- Require out-of-sample and forward-test evidence before promotion.
+- Explain why a method failed as well as why it appeared to work.
+
+If internet research is available, prioritize primary documentation, academic research, transparent datasets, and sources with verifiable methodology. Treat social-media trader claims, YouTube/TikTok win-rate claims, screenshots, and testimonials as unverified until independently reproduced. Never fabricate sources or research.
+
+============================================================
+PART E — MARKET DATA AND QUOTEX INTELLIGENCE
+============================================================
+
+Supported environment goals:
+- Quotex first.
+- Compatible Chromium-based environments where technically feasible.
+- Demo and Live contexts clearly distinguished.
+- Regular Forex and OTC assets clearly separated.
+- 5-second and 1-minute analytical profiles.
+
+Build adapters only where platform access is technically and legally permitted. Do not bypass authentication, platform protections, or access controls. Do not claim compatibility without testing.
+
+DATA LABELS
+VERIFIED_PLATFORM_DATA
+EXTERNAL_LIVE_DATA
+HISTORICAL_DATA
+USER_IMPORTED_DATA
+DEMO_SIMULATED_DATA
+UNVERIFIED_DATA
+
+Never mix these labels. Every displayed price, candle, indicator, and signal must retain provenance.
+
+Data-quality checks:
+- Stale quote detection
+- Missing candle detection
+- Duplicate timestamp detection
+- Timestamp/time-zone normalization
+- Candle OHLC consistency
+- Abnormal jump detection
+- Feed delay and update-frequency checks
+- Cross-source divergence checks
+- Candle synchronization checks
+- Data completeness scoring
+
+Never generate random candles and present them as real market data. Do not assume an external Forex feed is the same as a Quotex OTC feed. OTC price-generation mechanics may be opaque; label conclusions accordingly.
+
+CSV support:
+- OHLC candle imports
+- Tick/quote datasets where available
+- BTCUSDT candle files
+- Quotex trade-history exports
+- Strategy test results
+Validate schema, delimiter, decimal format, timestamps, missing values, duplicates, ordering, and OHLC consistency. Show import errors clearly and never silently discard records.
+
+============================================================
+PART F — MARKET SCANNER AND BEST MARKET RIGHT NOW
+============================================================
+
+Create a Market Scanner that identifies assets accessible through the supported interface and ranks only those with sufficient reliable data.
+
+Feature name: BEST MARKET RIGHT NOW.
+
+For each candidate market, show:
+- Asset and pair name
+- OTC or regular market classification
+- Data source and quality
+- Quote freshness
+- Current regime (trend/range/high-noise/uncertain)
+- Volatility state
+- Directional context
+- Relevant structure and liquidity observations
+- Candidate direction, if any
+- Calibrated probability only when statistically justified
+- Confidence/uncertainty explanation
+- Expiry suitability
+- Reasons supporting the assessment
+- Reasons against trading
+- Timestamp of analysis
+
+Rank markets using transparent criteria: data integrity, feed freshness, regime suitability, strategy validation for that asset/expiry, volatility conditions, and estimated edge with uncertainty. Do not rank merely by candle activity or arbitrary composite scores.
+
+If no asset meets minimum quality and evidence thresholds, show “NO QUALIFIED OPPORTUNITY.” Never invent a best market.
+
+============================================================
+PART G — SIGNAL ENGINE
+============================================================
+
+Primary outputs:
+- UP
+- DOWN
+- NO SIGNAL
+
+Do not force an UP/DOWN signal to reduce NO SIGNAL frequency. Investigate excessive NO SIGNAL results through diagnostics: missing inputs, overly restrictive filters, contradictory features, low-quality data, expiry mismatch, and model calibration. Improve rules only when tests support the change.
+
+Potential feature groups:
+- Market structure
+- Price action
+- Candlestick context
+- Support/resistance
+- Supply/demand
+- Liquidity observations
+- Momentum
+- Volatility and regime
+- Session/time context
+- Multi-timeframe alignment
+- Data quality
+- Quote/tick behaviour
+- Expiry and payout conditions
+- Statistical model output
+
+Use modular features and transparent weights. Do not assume all indicators deserve equal importance. Avoid counting highly correlated indicators as independent confirmations.
+
+Display separately:
+- Raw model score
+- Estimated probability
+- Calibrated probability
+- Confidence interval/uncertainty where available
+- Data-quality rating
+- Model version
+- Applicable asset and expiry
+- Historical validation window
+- Reasoning summary
+- Signal invalidation conditions
+
+A score of 90/100 is not automatically a 90% probability. Probability calibration must be measured on unseen data. If sample size is inadequate, label estimates preliminary or omit them.
+
+5-SECOND AND 1-MINUTE PROFILES MUST BE TESTED INDEPENDENTLY.
+Do not transfer strategy performance from one expiry to another without validation.
+
+5-second research focus:
+- Tick/quote update sequence
+- Micro price movement
+- Quote freshness
+- Feed and network latency
+- Micro volatility
+- Short-horizon momentum
+- Microstructure noise
+- Entry/expiry boundary behaviour
+- Payout sensitivity
+- Short-horizon conditional probabilities
+
+1-minute research focus:
+- 1-minute OHLC and candle state
+- Micro/intraday structure
+- Momentum and volatility
+- Support/resistance and supply/demand
+- Liquidity context where observable
+- Multi-timeframe context
+- Entry timing and expiry compatibility
+- News/session/regime filters
+
+============================================================
+PART H — STRATEGY LAB AND VALIDATION
+============================================================
+
+Build a Strategy Lab with:
+- Strategy creation and versioning
+- Explicit entry conditions
+- Explicit invalidation conditions
+- Filters and confirmation rules
+- Asset and expiry selection
+- Historical backtesting
+- Forward testing
+- Strategy comparison
+- Parameter sensitivity
+- Regime/session breakdown
+- Exportable reports
+
+Test strategies against baselines and use chronological data splits. Include:
+- In-sample testing
+- Out-of-sample testing
+- Walk-forward testing
+- Rolling/expanding windows
+- Bootstrap and Monte Carlo analysis where appropriate
+- Sensitivity and robustness analysis
+- Regime-specific testing
+- Multiple-testing correction where relevant
+- Independent replication where possible
+
+Do not optimize solely for win rate. Binary-option payout asymmetry matters. For a fixed net payout rate r per winning stake, the idealized break-even win probability is:
+
+P_BE = 1 / (1 + r)
+
+State payout assumptions clearly. Include uncertainty intervals, realistic execution assumptions, and sample-size adequacy. Do not claim profitability from a tiny sample or a short lucky streak.
+
+Performance metrics:
+- Number of trades
+- Wins and losses
+- Win rate
+- Payout distribution
+- Break-even win rate
+- Expected value per trade
+- Net result under stated stake assumptions
+- Maximum drawdown
+- Consecutive win/loss distributions
+- Performance by asset, expiry, session, regime, and data source
+- Calibration and confidence intervals
+- Edge decay and model drift
+
+============================================================
+PART I — RISK, SAFETY, AND RESPONSIBLE USE
+============================================================
+
+This is an analytical decision-support tool, not a guarantee of profit. Binary options are high risk; the platform, payout, data feed, and counterparty risks must be made visible.
+
+Include:
+- Daily/weekly loss limits
+- Maximum drawdown thresholds
+- Stake-to-bankroll monitoring
+- Overtrading and revenge-trading warnings
+- Martingale risk warnings
+- Stop-trading conditions
+- Demo/live distinction
+- Risk acknowledgement before live-context use
+
+Do not encourage reckless recovery trading or promise leaderboard success. Do not automatically place live trades unless the user separately requests it and a technically supported, permitted, safe workflow is established. Default to analysis and user-controlled execution.
+
+============================================================
+PART J — PREMIUM UI/UX: OPIUM/W0P1UM-INSPIRED
+============================================================
+
+Redesign the current SAANTRADE AI interface. The desired reference is the user's Opium/W0P1UM extension: polished, professional, coherent, responsive, and smooth. Treat “500 FPS game-like smoothness” as a perceived responsiveness aspiration, not a literal browser FPS promise.
+
+Visual direction:
+- Premium dark trading-terminal aesthetic
+- Clear information hierarchy
+- Consistent spacing and typography
+- Restrained accent colors
+- Subtle borders and depth
+- Clean data visualization
+- Fast transitions
+- Responsive layout
+- Strong loading, empty, error, and success states
+
+Avoid:
+- Cheap gradients and excessive glow
+- Cluttered cards
+- Huge buttons
+- Random animations
+- Excessive motion
+- Decorative effects that slow the extension
+- Fake live tickers or fake activity
+- Controls that do nothing
+
+Main screens:
+1. Dashboard
+2. Market Scanner
+3. Best Market Right Now
+4. Signal Analysis
+5. Strategy Lab
+6. Backtesting
+7. Knowledge Base (1,500)
+8. Advanced Liquidity (125)
+9. Trade History
+10. Performance Analytics
+11. Data Import
+12. Settings
+
+Dashboard information:
+- Connection state
+- Selected asset
+- OTC/regular classification
+- Data provenance and freshness
+- Current regime
+- Analysis status
+- UP/DOWN/NO SIGNAL output
+- Calibrated probability only if justified
+- Expiry context
+- Scan action
+- Best-market recommendation
+- Recent analysis history
+- Performance snapshot
+
+Scanner interaction:
+- Clear stages and progress
+- Do not fake analysis progress
+- Show what data is being evaluated
+- Smooth state changes
+- Clear completion, timeout, and failure messages
+
+Optional 2D/3D mode:
+- A 2D interface must remain the default reliable mode.
+- Add 3D/WebGL/Three.js only if it materially improves visualization.
+- Provide a graceful fallback.
+- Keep memory and CPU usage low.
+- Never let 3D effects block scanning or degrade mobile usability.
+
+All visible controls must work. Provide keyboard/touch-friendly interaction, accessible contrast, clear focus states, and responsive layouts.
+
+============================================================
+PART K — TECHNICAL ARCHITECTURE
+============================================================
+
+Audit the existing code before choosing architecture. Target a modular Manifest V3 browser extension where appropriate.
+
+Separate modules for:
+1. Platform adapters
+2. Data acquisition
+3. Data validation/provenance
+4. Candle/tick normalization
+5. Feature extraction
+6. Knowledge index
+7. Liquidity research engine
+8. Market regime classification
+9. Signal generation
+10. Probability calibration
+11. Market ranking
+12. Strategy definitions
+13. Backtesting
+14. Performance analytics
+15. UI components
+16. Storage and migrations
+17. Import/export
+18. Logging and diagnostics
+19. Automated tests
+
+Engineering requirements:
+- Use isolated content scripts and service-worker-safe architecture.
+- Avoid fragile selectors where possible.
+- Handle page reloads, reconnects, tab changes, and unavailable assets.
+- Use defensive parsing and explicit error states.
+- Keep UI rendering separate from analysis calculations.
+- Avoid blocking the main thread with heavy computation.
+- Minimize unnecessary dependencies.
+- Version stored data and migrations.
+- Avoid leaking secrets or account identifiers.
+- Do not store credentials.
+- Respect browser permissions and platform terms.
+
+============================================================
+PART L — IMPLEMENTATION PLAN
+============================================================
+
+STAGE 1: PROJECT AUDIT
+Inspect every supplied file. Report architecture, features, broken behaviour, signal issues, data limitations, UI weaknesses, dependencies, and risks. Do not delete or replace working modules.
+
+STAGE 2: REQUIREMENTS AND ARCHITECTURE
+Create a feature map and architecture plan. Map all 30 core modules and nine liquidity phases to the knowledge engine. Preserve the supplied IDs and titles.
+
+STAGE 3: KNOWLEDGE REGISTRY
+Create a structured, searchable registry for all 1,625 topics. Verify counts, IDs, module/phase membership, and exact titles. Generate an integrity report. Keep experimental discoveries outside the locked libraries.
+
+STAGE 4: DATA LAYER
+Implement source adapters, provenance labels, timestamp handling, validation, stale-feed detection, CSV import, and OTC/regular separation.
+
+STAGE 5: ANALYTICAL ENGINE
+Implement feature extraction, market-regime classification, structure/price-action analysis, liquidity observations, signal logic, probability calibration, and best-market ranking. Each module must expose diagnostics and test coverage.
+
+STAGE 6: STRATEGY AND VALIDATION
+Implement strategy definitions, reproducible backtesting, out-of-sample evaluation, forward testing records, and performance analytics.
+
+STAGE 7: UI REDESIGN
+Implement the premium UI design system and all screens. Test real functionality, responsive behaviour, and performance.
+
+STAGE 8: QUALITY ASSURANCE
+Run unit, integration, regression, data-integrity, UI, and performance tests. Fix issues and retest.
+
+STAGE 9: FINAL AUDIT
+Provide a clear completion report distinguishing:
+- Implemented and tested
+- Implemented but not fully tested
+- Partially implemented
+- Not implemented
+- Blocked by platform/data limitations
+- Failed tests
+- Known risks and next steps
+
+============================================================
+PART M — ACCEPTANCE CRITERIA
+============================================================
+
+The project is not complete unless:
+- Exactly 1,500 core topic records are present with IDs 1–1500.
+- Exactly 125 liquidity topic records are present with independent IDs 1–125.
+- Total knowledge target count is 1,625.
+- All names and module/phase assignments match this prompt.
+- No topic is silently missing, duplicated, renamed, or merged.
+- Knowledge records have research/implementation/validation status fields.
+- Data sources are labelled and stale or missing data is detected.
+- OTC and regular-market data are not falsely treated as equivalent.
+- Signals are explainable and can legitimately return NO SIGNAL.
+- Probability labels are calibrated or explicitly marked unavailable/preliminary.
+- Market ranking uses transparent, validated criteria.
+- 5-second and 1-minute performance is evaluated separately.
+- Backtests avoid look-ahead leakage and report sample limitations.
+- UI controls are functional, not decorative.
+- No fake data or fabricated performance claims appear.
+- Automated tests and manual QA results are reported honestly.
+
+============================================================
+PART N — NON-NEGOTIABLE RULES
+============================================================
+
+1. Never fabricate live prices, candles, data, research, sources, or results.
+2. Never promise guaranteed accuracy, profit, or leaderboard success.
+3. Never force UP/DOWN signals to reduce NO SIGNAL frequency.
+4. Never hide uncertainty or data-quality problems.
+5. Never confuse OTC and regular Forex.
+6. Never treat ICT/SMC concepts as proven facts without evidence.
+7. Never alter the locked 1,500 or separate 125 topic libraries without authorization.
+8. Never mark a feature complete because its UI exists.
+9. Never claim tests passed unless they were run.
+10. Never remove working code without a documented technical reason.
+11. Never prioritize animations over stability, responsiveness, and analytical correctness.
+12. Never use a tiny sample to claim a reliable edge.
+13. Never count correlated indicators as independent evidence.
+14. Never present model scores as probabilities without calibration.
+15. Never make live trades automatically by default.
+
+============================================================
+FINAL INSTRUCTION
+============================================================
+
+Begin with STAGE 1: inspect the existing SAANTRADE AI project and report what is actually present. Then proceed through the stages in order.
+
+Do not immediately generate a replacement extension. Do not skip the audit. Do not claim that the entire knowledge base has been implemented just because the topic registry has been created.
+
+The final objective is a stable, premium, evidence-driven SAANTRADE AI system that connects the full 1,500-topic core syllabus and the separate 125-topic Advanced Liquidity Library to real, testable analytical functionality.
+
+PROJECT NAME: SAANTRADE AI
+MASTER TARGET: 1,625 KNOWLEDGE TOPICS
+CORE: 1,500 TOPICS / 30 MODULES
+ADVANCED LIQUIDITY: 125 TOPICS / 9 PHASES
+PRIMARY SPECIALIZATION: QUOTEX / 5-SECOND / 1-MINUTE
+UI REFERENCE: OPIUM/W0P1UM-INSPIRED PREMIUM EXPERIENCE
